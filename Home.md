@@ -2,7 +2,7 @@
 
 In this Quickstart Guide, you will learn how to create your first **_aplib test_** in Unity. You can also use it to learn aplib in general.
 
-[Aplib](https://github.com/team-zomsa/aplib.net) is a C# library that allows you to create automated playtests for your games with ease.
+[Aplib](https://github.com/team-zomsa/aplib.net-research) is a C# library that allows you to create automated playtests for your games with ease.
 Aplib is driven by the Belief-Desire-Intention (BDI) model, a widely used framework in artificial intelligence for agent-based systems.
 That sounds intimidating, but don't worry; you'll have your first aplib test running in no time!
 
@@ -15,7 +15,7 @@ Open a Unity project that you would like to write aplib tests for, or create an 
 
 ### 2. Install the Unity Package
 
-Head to [the repository of our Unity Package for aplib](https://github.com/team-zomsa/Aplib-Unity-Package) and follow the instructions there to install the Unity Package for aplib within your Unity project.
+Head to [the repository of our Unity Package for aplib](https://github.com/team-zomsa/Aplib-Unity-Package-Research) and follow the instructions there to install the Unity Package for aplib within your Unity project.
 
 ### 3. Set up a test assembly
 
